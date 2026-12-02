@@ -133,7 +133,7 @@ with tab1:
         legend=dict(orientation="h", y=-0.22),
         height=430,
     )
-    col_left.plotly_chart(fig_trend, use_container_width=True)
+    col_left.plotly_chart(fig_trend, width="stretch")
 
     sku_filt = (
         filtered_po.groupby(["material_name", "category"], as_index=False)
@@ -170,7 +170,7 @@ with tab1:
         legend=dict(orientation="h", y=-0.25),
         height=430,
     )
-    col_right.plotly_chart(fig_pareto, use_container_width=True)
+    col_right.plotly_chart(fig_pareto, width="stretch")
 
 with tab2:
     sc_filt = scorecard[
@@ -204,10 +204,10 @@ with tab2:
     )
     fig_scatter.add_vline(x=80, line_dash="dash", line_color="#64748B")
     fig_scatter.add_hline(y=3, line_dash="dash", line_color="#64748B")
-    st.plotly_chart(fig_scatter, use_container_width=True)
+    st.plotly_chart(fig_scatter, width="stretch")
 
     st.subheader("Supplier Risk Scorecard")
-    st.dataframe(sc_filt, use_container_width=True, hide_index=True)
+    st.dataframe(sc_filt, width="stretch", hide_index=True)
 
 with tab3:
     col_a, col_b = st.columns([1, 1.4])
@@ -222,7 +222,7 @@ with tab3:
         color_discrete_sequence=["#1E8449", "#F1C40F", "#E67E22", "#D35400", "#C0392B"],
     )
     fig_delay.update_layout(showlegend=False, height=400)
-    col_a.plotly_chart(fig_delay, use_container_width=True)
+    col_a.plotly_chart(fig_delay, width="stretch")
 
     exc = (
         filtered_po[filtered_po["ppv_pct"] > 0.05]
@@ -243,4 +243,4 @@ with tab3:
         .head(40)
     )
     col_b.subheader("High-Variance PO Exceptions (> +5% vs. Market Index)")
-    col_b.dataframe(exc, use_container_width=True, hide_index=True, height=360)
+    col_b.dataframe(exc, width="stretch", hide_index=True, height=360)
