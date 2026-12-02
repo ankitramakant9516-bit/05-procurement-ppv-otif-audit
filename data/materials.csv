@@ -1,0 +1,9 @@
+material_id,material_name,category,uom,std_lead_days
+RM-01,P20 Tool Steel,Tooling Steel,kg,14
+RM-02,H13 Steel,Tooling Steel,kg,18
+RM-03,Polypropylene Homopolymer,Polymers,kg,7
+RM-04,HDPE,Polymers,kg,7
+RM-05,ABS Resin,Polymers,kg,9
+RM-06,Brass Inserts,Hardware,pcs,10
+RM-07,Hydraulic Oil,Consumables,litre,5
+RM-08,Corrugated Packaging,Packaging,box,4

@@ -1,0 +1,19 @@
+supplier_id,supplier_name,state,category_focus
+SUP-01,Kalyani Alloy Steels,Maharashtra,Tooling Steel
+SUP-02,Rajkot Precision Mould Steel,Gujarat,Tooling Steel
+SUP-03,Ludhiana Forge & Die Supply,Punjab,Tooling Steel
+SUP-04,Chakan Special Steels,Maharashtra,Tooling Steel
+SUP-05,Hazira Polymer Distributors,Gujarat,Polymers
+SUP-06,Halol Polychem Traders,Gujarat,Polymers
+SUP-07,Bhiwandi Resin Logistics,Maharashtra,Polymers
+SUP-08,Panipat Petrochem Agencies,Haryana,Polymers
+SUP-09,Vadodara Thermoplast Corp,Gujarat,Polymers
+SUP-10,Jamnagar Brass Turnings,Gujarat,Hardware
+SUP-11,Pune Precision Fasteners,Maharashtra,Hardware
+SUP-12,Faridabad Micro Inserts,Haryana,Hardware
+SUP-13,Thane Industrial Lubes,Maharashtra,Consumables
+SUP-14,Manesar HydroFluids,Haryana,Consumables
+SUP-15,Hosur Tribology Solutions,Tamil Nadu,Consumables
+SUP-16,Vapi Kraft Corrugators,Gujarat,Packaging
+SUP-17,Noida PackTech Boxes,Uttar Pradesh,Packaging
+SUP-18,Sriperumbudur Cartons,Tamil Nadu,Packaging
